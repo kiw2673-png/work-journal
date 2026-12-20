@@ -125,13 +125,13 @@
 </head>
 <body>
 <!-- AUTH -->
-<div id="authScreen" class="scr active"><div class="abg"><div class="acard fi"><div style="text-align:center;margin-bottom:24px"><div id="authIcon" class="aico ui">📋</div><div style="font-size:14px;color:var(--ts);letter-spacing:1px;font-weight:600;margin-bottom:4px">대성쎌틱에너시스(주)</div><h1 style="font-size:24px;font-weight:700">CS업무일지</h1><div style="font-size:11px;color:var(--ts);margin-top:2px;opacity:.7">v3.13.4</div><p id="authSub" style="margin-top:6px;color:var(--ts);font-size:16px">사번을 입력하세요</p></div><div id="authErr" class="err" style="display:none"></div>
+<div id="authScreen" class="scr active"><div class="abg"><div class="acard fi"><div style="text-align:center;margin-bottom:24px"><div id="authIcon" class="aico ui">📋</div><div style="font-size:14px;color:var(--ts);letter-spacing:1px;font-weight:600;margin-bottom:4px">대성쎌틱에너시스(주)</div><h1 style="font-size:24px;font-weight:700">CS업무일지</h1><div style="font-size:11px;color:var(--ts);margin-top:2px;opacity:.7">v3.14.0</div><p id="authSub" style="margin-top:6px;color:var(--ts);font-size:16px">사번을 입력하세요</p></div><div id="authErr" class="err" style="display:none"></div>
 <div id="loginStep"><label class="fl" style="font-size:15px">회사 사번 (9자리)</label><input id="empIdInput" class="fi-input" maxlength="9" placeholder="000000000" style="font-size:17px;padding:12px 14px"><div style="text-align:right;font-size:13px;color:var(--ts);margin-top:3px"><span id="empCnt">0</span>/9</div><button id="loginBtn" class="btn bd" style="margin-top:8px;font-size:17px;padding:14px" disabled>로그인</button><div style="text-align:center;margin-top:18px"><button onclick="showAL()" style="background:none;border:2px solid var(--admin);color:var(--admin);font-size:16px;cursor:pointer;font-family:inherit;padding:10px 24px;border-radius:10px;font-weight:700">🔐 관리자 모드</button></div></div>
 <div id="regStep" style="display:none"><div style="background:var(--ibg);border-radius:8px;padding:10px 14px;margin-bottom:14px;font-size:15px">사번: <strong id="regEmpId"></strong></div><label class="fl" style="font-size:15px">이름</label><input id="nameInput" class="fi-input" placeholder="이름" style="margin-bottom:12px;font-size:15px"><label class="fl" style="font-size:15px">지사명</label><select id="branchSelect" class="fi-sel" style="font-size:15px"><option value="">선택</option></select><div style="display:flex;gap:8px;margin-top:18px"><button onclick="backTL()" class="btn bo" style="flex:1;font-size:15px;padding:12px">뒤로</button><button onclick="doReg()" class="btn bp" style="flex:2;font-size:15px;padding:12px">등록</button></div></div>
 <div id="admStep" style="display:none"><label class="fl" style="font-size:15px">관리자 코드</label><input id="admCodeInput" class="fi-input" type="password" placeholder="관리자 코드" style="font-size:15px"><div style="display:flex;gap:8px;margin-top:16px"><button onclick="backTL()" class="btn bo" style="flex:1;font-size:15px;padding:12px">뒤로</button><button onclick="doAL()" class="btn ba" style="flex:2;font-size:15px;padding:12px">로그인</button></div></div></div></div></div>
 
 <!-- JOURNAL -->
-<div id="journalScreen" class="scr"><div class="hdr uh"><div class="ht"><div style="display:flex;align-items:center;gap:7px"><span style="font-size:18px">📋</span><div><div style="font-size:9px;opacity:.6;letter-spacing:1px">대성쎌틱에너시스(주)</div><span style="font-size:15px;font-weight:700">CS업무일지</span> <span style="font-size:9px;opacity:.5;font-weight:400">v3.13.4</span></div></div><div style="display:flex;gap:6px;align-items:center"><button onclick="openSolModal()" style="padding:5px 11px;border:1.5px solid rgba(255,255,255,.4);border-radius:8px;background:rgba(255,255,255,.12);color:#fff;font-size:11px;font-weight:600;cursor:pointer;font-family:inherit">💡 해결법</button><button onclick="goAdminMode()" style="padding:5px 11px;border:1.5px solid rgba(255,255,255,.4);border-radius:8px;background:rgba(255,255,255,.12);color:#fff;font-size:11px;font-weight:600;cursor:pointer;font-family:inherit">🛡️ 관리자</button><button class="blo" onclick="doLO()">로그아웃</button></div></div><div class="hi"><div><div style="font-size:10px;opacity:.6" id="jBr"></div><div style="font-size:14px;font-weight:600" id="jUsr"></div></div><button onclick="openSchedule()" style="display:flex;align-items:center;gap:5px;padding:7px 13px;border:1.5px solid rgba(255,255,255,.4);border-radius:9px;background:rgba(255,255,255,.15);color:#fff;font-size:11px;font-weight:700;cursor:pointer;font-family:inherit;letter-spacing:.3px"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>팀일정</button></div></div>
+<div id="journalScreen" class="scr"><div class="hdr uh"><div class="ht"><div style="display:flex;align-items:center;gap:7px"><span style="font-size:18px">📋</span><div><div style="font-size:9px;opacity:.6;letter-spacing:1px">대성쎌틱에너시스(주)</div><span style="font-size:15px;font-weight:700">CS업무일지</span> <span style="font-size:9px;opacity:.5;font-weight:400">v3.14.0</span></div></div><div style="display:flex;gap:6px;align-items:center"><button onclick="openSolModal()" style="padding:5px 11px;border:1.5px solid rgba(255,255,255,.4);border-radius:8px;background:rgba(255,255,255,.12);color:#fff;font-size:11px;font-weight:600;cursor:pointer;font-family:inherit">💡 해결법</button><button onclick="goAdminMode()" style="padding:5px 11px;border:1.5px solid rgba(255,255,255,.4);border-radius:8px;background:rgba(255,255,255,.12);color:#fff;font-size:11px;font-weight:600;cursor:pointer;font-family:inherit">🛡️ 관리자</button><button class="blo" onclick="doLO()">로그아웃</button></div></div><div class="hi"><div><div style="font-size:10px;opacity:.6" id="jBr"></div><div style="font-size:14px;font-weight:600" id="jUsr"></div></div><button onclick="openSchedule()" style="display:flex;align-items:center;gap:5px;padding:7px 13px;border:1.5px solid rgba(255,255,255,.4);border-radius:9px;background:rgba(255,255,255,.15);color:#fff;font-size:11px;font-weight:700;cursor:pointer;font-family:inherit;letter-spacing:.3px"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>팀일정</button></div></div>
 <div class="cw">
 <div class="sc fi"><div class="sh" style="background:linear-gradient(135deg,rgba(52,152,219,.05),transparent)"><h3 style="font-size:15px;font-weight:700">🏗️ 현장업무</h3><div style="display:flex;align-items:center;gap:6px"><button onclick="resetForm()" style="display:flex;align-items:center;gap:4px;padding:5px 10px;border:1.5px solid var(--border);border-radius:7px;background:var(--ibg);color:var(--ts);font-size:11px;font-weight:600;cursor:pointer;font-family:inherit;white-space:nowrap"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>새로작성</button><input type="date" id="jDtInput" onchange="onDateChange()" style="padding:5px 8px;border:1.5px solid var(--border);border-radius:7px;background:var(--ibg);color:var(--text);font-size:11px;font-family:inherit;font-weight:600;cursor:pointer"></div></div><textarea id="field1" class="sta" style="display:none"></textarea><div class="cgs" id="caseGroups"></div><div id="f1TagArea" class="qtag-row" style="display:none;padding:4px 14px 6px"></div><button class="add-cg" onclick="addCase()">+ 현장지원 추가</button></div>
 <div class="sc fi"><div class="sh" style="background:linear-gradient(135deg,rgba(0,184,148,.05),rgba(243,156,18,.03))"><h3>💬 상담 & 특이사항</h3><div style="display:flex;gap:4px"><button class="vb idle" id="vbField2" onclick="toggleV(this,'field2')"><span>🎙</span> 말하기</button><button id="vpField2" onclick="pauseV()" style="display:none;padding:5px 10px;border:none;border-radius:7px;background:#F39C12;color:#fff;font-size:11px;cursor:pointer;font-family:inherit">⏸ 일시정지</button></div></div><div id="f2TagArea" class="qtag-row" style="display:none;padding:4px 14px 0;margin-bottom:0"></div><textarea id="field2" class="sta" placeholder="상담업무 및 특이사항 입력..."></textarea>
@@ -177,7 +177,7 @@
 <div id="histSec" style="margin-top:24px;display:none"><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px"><h3 style="font-size:13px;font-weight:700;color:var(--ts);margin:0">📅 최근 기록</h3><button id="histToggleBtn" onclick="toggleHistList()" style="width:24px;height:24px;border:1px solid var(--border);border-radius:6px;background:var(--ibg);color:var(--ts);font-size:15px;line-height:1;cursor:pointer;font-family:inherit;padding:0">−</button></div><div id="histList"></div></div></div></div>
 
 <!-- ADMIN -->
-<div id="adminScreen" class="scr"><div class="hdr ah"><div style="max-width:820px;margin:0 auto"><div class="ht"><div style="display:flex;align-items:center;gap:7px"><span style="font-size:18px">🛡️</span><div><span style="font-size:15px;font-weight:700">관리자</span> <span id="adminRoleBadge" style="font-size:10px;background:rgba(255,255,255,.18);padding:1px 7px;border-radius:10px;margin-left:4px"></span> <span style="font-size:9px;opacity:.5;font-weight:400">v3.13.4</span></div></div><div style="display:flex;gap:6px;align-items:center"><button class="blo" onclick="goJournalMode()">📋 업무일지</button><button class="blo" onclick="doLO()">로그아웃</button></div></div><div class="stc" id="admStats"></div></div></div>
+<div id="adminScreen" class="scr"><div class="hdr ah"><div style="max-width:820px;margin:0 auto"><div class="ht"><div style="display:flex;align-items:center;gap:7px"><span style="font-size:18px">🛡️</span><div><span style="font-size:15px;font-weight:700">관리자</span> <span id="adminRoleBadge" style="font-size:10px;background:rgba(255,255,255,.18);padding:1px 7px;border-radius:10px;margin-left:4px"></span> <span style="font-size:9px;opacity:.5;font-weight:400">v3.14.0</span></div></div><div style="display:flex;gap:6px;align-items:center"><button class="blo" onclick="goJournalMode()">📋 업무일지</button><button class="blo" onclick="doLO()">로그아웃</button></div></div><div class="stc" id="admStats"></div></div></div>
 <div class="aw"><div class="atabs" id="adminTabs"></div><div id="tabStats"></div><div id="tabReport" style="display:none"></div><div id="tabWeekly" style="display:none"></div><div id="tabMonthly" style="display:none"></div><div id="tabAnalysis" style="display:none"></div><div id="tabSearch" style="display:none"></div><div id="tabCSR" style="display:none"></div><div id="tabVoc" style="display:none"></div><div id="tabSettings" style="display:none"></div><div id="tabUsers" style="display:none"></div><div id="tabUpload" style="display:none"></div><div id="tabSchedule" style="display:none"></div><div id="tabMap" style="display:none"></div><div id="tabArea" style="display:none"></div></div></div>
 
 <!-- DETAIL -->
@@ -2286,7 +2286,7 @@ function copyWkText(){
 }
 
 /* ══ ANALYSIS ══ */
-function loadAnal(){/* 주 시작: 토요일 (토~금) */const today=new Date();const sat=new Date(today);sat.setDate(today.getDate()-((today.getDay()+1)%7));
+function loadAnal(){/* 주 시작: 토요일 (토~금) */qiResetCache();const today=new Date();const sat=new Date(today);sat.setDate(today.getDate()-((today.getDay()+1)%7));
   const MODEL_LIST=[...new Set([...getAllModelNames(),...EXTRA_MODELS,"기타"])];
   let h='<div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap">'
     +'<div style="display:flex;background:var(--ibg);border-radius:8px;padding:2px;gap:2px">'
@@ -2334,11 +2334,408 @@ function normModel(s){if(!s||s.trim()==="")return"기타";const up=s.trim();cons
     if(su===mu||su.startsWith(mu+" ")||su.startsWith(mu+"-")||su.startsWith(mu+"_"))return m;}
   const first=up.split(/[\s\-_]/)[0];return first||"기타";}
 
+/* ══ 품질개선 검토: 급증·반복 감지 (분석탭 주간/월간/연간 공용) ══
+   - 같은 모델 + 같은 불량유형(증상)을 하나의 '유형'으로 묶고, 이전 기간과 비교해
+     ⚡급증(짧은 기간에 평소보다 크게 늘어남) / 🔁반복(여러 기간 계속 발생)을 표시
+   - 단서: 제조일 집중, 이전AS·처리내용에 반복 언급된 부품, 동일 S/N 재방문
+   - 개선 이력(settings/config.qualityFixes): 적용일 전후 월평균 비교, 개선 후 재발 경고 */
+/*QI-CORE-START*/
+const QI_CFG={
+  week:{hist:8,spikeMin:3,spikeRatio:2,repWin:6,repHit:4,repMin:4},   // 직전 8주와 비교 / 최근 6주 중 4주 이상
+  month:{hist:6,spikeMin:5,spikeRatio:2,repWin:4,repHit:3,repMin:5},  // 직전 6개월과 비교 / 최근 4개월 중 3개월 이상
+  year:{hist:3,spikeMin:5,spikeRatio:2,repHit:6,repMin:10}            // 월별로 직전 3개월과 비교 / 연중 6개월 이상
+};
+/* 불량이 아닌 접수유형은 품질개선 감지에서 제외 */
+const QI_SKIP_SYM=new Set(["현장지원요청","기술문의","부품문의","민원","콜센터","특판","기타"]);
+/* 소음은 세부유형(팬소음·부르릉소음…)이 흩어져 입력되므로 '소음'으로 묶고 세부유형은 따로 집계 */
+function qiSymKey(s){s=String(s||"").trim();if(!s)return"";return /^소음/.test(s)?"소음":s}
+function qiSymSub(s){const m=String(s||"").match(/^소음\((.+)\)$/);return m?m[1]:""}
+/* 부품 사전 — 위에서부터 매칭하고 매칭된 글자는 지워서 '배기온도센서'가 '온도센서'로 중복 집계되지 않게 함 */
+const QI_PARTS=[
+  ["배기온도센서",/배기\s*온도\s*센서|배기\s*센서|배기\s*서미스터/],
+  ["온수센서",/온수\s*센서/],
+  ["난방센서",/난방\s*센서/],
+  ["응축수센서",/응축수\s*센서/],
+  ["온도센서",/온도\s*센서|서미스터/],
+  ["화염감지기",/화염\s*감지|화염\s*센서|플레임\s*로드|불꽃\s*감지/],
+  ["스파크플러그",/스파크\s*플러그|점화\s*플러그|점화\s*전극|스파크\s*전극/],
+  ["점화기",/점화\s*트랜스|이그나이터|점화기/],
+  ["비례제어밸브",/비례\s*제어\s*밸브|비례\s*밸브/],
+  ["가스밸브",/가스\s*밸브|가스\s*변/],
+  ["급기팬",/급기\s*팬|송풍기|팬\s*모터|블로[워어]/],
+  ["순환펌프",/순환\s*펌프|펌프/],
+  ["열교환기",/열\s*교환기|열교/],
+  ["컨트롤러(PCB)",/컨트롤러|콘트롤러|PCB|피씨비|메인\s*보드|기판/i],
+  ["버너",/버너/],
+  ["삼방밸브",/삼방\s*밸브|3\s*방\s*밸브|삼방변/],
+  ["유량센서",/유량\s*센서|유량\s*스위치|플로우\s*센서/],
+  ["수압센서",/수압\s*센서|수압\s*스위치|압력\s*센서|압력\s*스위치/],
+  ["과열방지장치",/과열\s*방지|바이메탈|온도\s*퓨즈/],
+  ["거버너",/거버너|정압기/],
+  ["릴레이",/릴레이/],
+  ["온도조절기",/온도\s*조절기|룸\s*콘|실내\s*조절기/],
+  ["배기통",/배기\s*통|연통/],
+  ["사이폰",/사이[폰펀]|트랩/],
+  ["패킹/오링",/패킹|오링|o-?ring|가스켓|개스킷/i]
+];
+function qiParts(txt){
+  let t=String(txt||"");const out=[];if(!t.trim())return out;
+  for(const [name,re] of QI_PARTS){if(re.test(t)){out.push(name);t=t.replace(new RegExp(re.source,re.flags+"g")," ")}}
+  return out}
+/* 케이스 수 기준 상위 부품 (2건 이상 언급된 것만) */
+function qiTopParts(cases,field,k,min){k=k||3;min=min||2;const cnt={};
+  cases.forEach(c=>qiParts(c[field]).forEach(p=>{cnt[p]=(cnt[p]||0)+1}));
+  return Object.entries(cnt).filter(([,n])=>n>=min).sort((a,b)=>b[1]-a[1]).slice(0,k)}
+function qiMfgMonth(s){s=String(s||"").trim();let m=s.match(/^(\d{4})\s*[-./년]?\s*(\d{1,2})/);
+  if(!m){const m2=s.match(/^(\d{2})\s*[-./]\s*(\d{1,2})/);if(m2)m=[m2[0],"20"+m2[1],m2[2]]}
+  if(!m)return null;const y=+m[1],mo=+m[2];if(y<2000||y>2100||mo<1||mo>12)return null;
+  return m[1]+"-"+String(mo).padStart(2,"0")}
+/* 제조일이 연속 3개월 안에 60% 이상(3건 이상) 몰려 있으면 생산 Lot 의심 단서로 표시 */
+function qiMfgCluster(cases){
+  const ms=cases.map(c=>qiMfgMonth(c.mfgDate)).filter(Boolean);const n=ms.length;
+  const res={filled:n,total:cases.length,cluster:null};if(n<3)return res;
+  const cnt={};ms.forEach(m=>{cnt[m]=(cnt[m]||0)+1});let best=null;
+  Object.keys(cnt).sort().forEach(k=>{const [y,mo]=k.split("-").map(Number);let s=0,last=k;
+    for(let i=0;i<3;i++){const d=new Date(y,mo-1+i,1);const kk=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0");if(cnt[kk]){s+=cnt[kk];last=kk}}
+    if(!best||s>best.n)best={n:s,from:k,to:last}});
+  if(best.n>=3&&best.n/n>=0.6)res.cluster={n:best.n,from:best.from,to:best.to,share:best.n/n};
+  return res}
+function qiSerialNorm(s){const v=String(s||"").toUpperCase().replace(/[\s\-_.]/g,"");
+  if(v.length<5||/^(없음|미확인|모름|NA|N\/A|0+|X+)$/.test(v))return"";return v}
+function qiP(s){const a=s.split("-");return new Date(+a[0],+a[1]-1,+a[2])}
+function qiAddDays(s,n){const d=qiP(s);d.setDate(d.getDate()+n);return ymd(d)}
+/* 비교 구간: 이전 기간(hist) + 현재 기간(cur). 연간은 현재 12개월이 모두 cur */
+function qiBuckets(period,dateStart){
+  const cfg=QI_CFG[period];const s=qiP(dateStart);const b=[];
+  if(period==="week"){
+    for(let i=cfg.hist;i>=0;i--){const f=new Date(s);f.setDate(s.getDate()-7*i);const t=new Date(f);t.setDate(f.getDate()+6);
+      b.push({from:ymd(f),to:ymd(t),cur:i===0,lbl:(f.getMonth()+1)+"/"+f.getDate()})}
+  }else if(period==="month"){
+    for(let i=cfg.hist;i>=0;i--){const f=new Date(s.getFullYear(),s.getMonth()-i,1);const t=new Date(f.getFullYear(),f.getMonth()+1,0);
+      b.push({from:ymd(f),to:ymd(t),cur:i===0,lbl:(f.getFullYear()!==s.getFullYear()?String(f.getFullYear()).slice(2)+".":"")+(f.getMonth()+1)+"월"})}
+  }else{
+    const y=s.getFullYear();
+    for(let i=-cfg.hist;i<12;i++){const f=new Date(y,i,1);const t=new Date(y,i+1,0);
+      b.push({from:ymd(f),to:ymd(t),cur:i>=0,lbl:(i<0?String(f.getFullYear()).slice(2)+".":"")+(f.getMonth()+1)+"월"})}
+  }
+  return b}
+function qiBucketIdx(buckets,date){if(!date)return -1;for(let i=0;i<buckets.length;i++){if(date>=buckets[i].from&&date<=buckets[i].to)return i}return -1}
+/* 보고서(entries) → 케이스 목록 (지사·모델 필터 적용, 모델명 정규화) */
+function qiFlatten(entries,brF,mdF){const out=[];
+  (entries||[]).forEach(e=>{if(brF&&brF!=="전체"&&e.branch!==brF)return;
+    (e.cases||[]).forEach(c=>{if(!(c.model||c.symptom))return;const nm=normModel(c.model);if(mdF&&mdF!=="전체"&&nm!==mdF)return;
+      out.push(Object.assign({},c,{model:nm,rawModel:c.model||"",date:e.date,branch:e.branch||"",name:e.name||""}))})});
+  return out}
+/* 동일 S/N이 서로 다른 날짜에 2번 이상 나온 제품 (그중 1번은 현재 기간) */
+function qiSerialRepeats(cases,buckets,dateStart,dateEnd){
+  const by={};cases.forEach(c=>{const s=qiSerialNorm(c.serial);if(!s||qiBucketIdx(buckets,c.date)<0)return;(by[s]=by[s]||[]).push(c)});
+  return Object.entries(by).map(([s,list])=>{list=list.slice().sort((a,b)=>a.date.localeCompare(b.date));return{serial:list[0].serial||s,norm:s,model:list[list.length-1].model,list,dates:[...new Set(list.map(c=>c.date))]}})
+    .filter(r=>r.dates.length>=2&&r.dates.some(d=>d>=dateStart&&d<=dateEnd))
+    .sort((a,b)=>b.dates.length-a.dates.length||b.dates[b.dates.length-1].localeCompare(a.dates[a.dates.length-1]))}
+/* 핵심 감지 */
+function qiDetect(cases,buckets,period,opt){
+  opt=opt||{};const cfg=QI_CFG[period];const today=opt.today||"9999-12-31";
+  /* covered[i]=그 구간에 보고서가 1건이라도 있는지(필터 무관). 앱 사용 전·데이터 없는 구간을 '0건'으로 보고
+     급증으로 오판하지 않도록, 데이터 없는 구간은 비교 기준에서 뺀다 */
+  const covered=opt.covered||buckets.map(()=>true);
+  const curIdx=buckets.map((b,i)=>b.cur?i:-1).filter(i=>i>=0);
+  const liveCur=curIdx.filter(i=>buckets[i].from<=today&&covered[i]); // 연간: 아직 오지 않은 달·데이터 없는 달은 평가 제외
+  const groups={};
+  cases.forEach(c=>{
+    const sym=qiSymKey(c.symptom);if(!sym||QI_SKIP_SYM.has(sym)||!c.model||c.model==="기타")return;
+    const bi=qiBucketIdx(buckets,c.date);if(bi<0)return;
+    const k=c.model+"\u0001"+sym;
+    const g=groups[k]||(groups[k]={key:k,model:c.model,sym,counts:buckets.map(()=>0),cases:[],subs:{}});
+    g.counts[bi]++;g.cases.push(c);const sub=qiSymSub(c.symptom);if(sub)g.subs[sub]=(g.subs[sub]||0)+1;
+  });
+  const issues=[];
+  Object.values(groups).forEach(g=>{
+    const cur=curIdx.reduce((s,i)=>s+g.counts[i],0);if(!cur)return;
+    let spike=null,repeat=null,base=null;
+    if(period==="year"){
+      liveCur.forEach(i=>{if(i<cfg.hist)return;const prev=[i-1,i-2,i-3].filter(j=>covered[j]);if(prev.length<2)return;
+        const b=prev.reduce((s,j)=>s+g.counts[j],0)/prev.length;const c=g.counts[i];
+        if(c>=cfg.spikeMin&&c>=cfg.spikeRatio*Math.max(b,1)){const r=c/Math.max(b,0.5);
+          if(!spike||r>spike.r||(r===spike.r&&c>spike.cnt))spike={idx:i,lbl:buckets[i].lbl,cnt:c,base:b,r,ratio:b>0?c/b:null}}});
+      const hit=liveCur.filter(i=>g.counts[i]>0).length;
+      if(hit>=cfg.repHit&&cur>=cfg.repMin)repeat={hit,win:liveCur.length,total:cur};
+    }else{
+      const ci=curIdx[0];const hi=[];for(let i=0;i<ci;i++)if(covered[i])hi.push(i);
+      base=hi.length?hi.reduce((s,i)=>s+g.counts[i],0)/hi.length:null;
+      if(base!=null&&cur>=cfg.spikeMin&&cur>=cfg.spikeRatio*Math.max(base,1))spike={idx:ci,lbl:buckets[ci].lbl,cnt:cur,base,ratio:base>0?cur/base:null};
+      const win=g.counts.slice(Math.max(0,ci-cfg.repWin+1),ci+1);const hit=win.filter(v=>v>0).length;const tot=win.reduce((s,v)=>s+v,0);
+      if(hit>=cfg.repHit&&tot>=cfg.repMin)repeat={hit,win:win.length,total:tot};
+    }
+    if(!spike&&!repeat)return;
+    const curCases=g.cases.filter(c=>c.date>=opt.dateStart&&c.date<=opt.dateEnd);
+    const subs={};curCases.forEach(c=>{const s=qiSymSub(c.symptom);if(s)subs[s]=(subs[s]||0)+1});
+    const fix=(opt.fixes||[]).filter(f=>f&&f.model===g.model&&qiSymKey(f.sym)===g.sym&&f.date&&f.date<=opt.dateEnd)
+      .sort((a,b)=>b.date.localeCompare(a.date))[0]||null;
+    const fixState=fix?(fix.date<=opt.dateStart?"after":"during"):null;
+    const serialRep=qiSerialRepeats(g.cases,buckets,opt.dateStart,opt.dateEnd).length;
+    issues.push({key:g.key,model:g.model,sym:g.sym,subs,counts:g.counts,cur,base,spike,repeat,
+      branches:new Set(curCases.map(c=>c.branch).filter(Boolean)).size,
+      cases:g.cases,curCases,mfg:qiMfgCluster(g.cases),
+      partsPrev:qiTopParts(g.cases,"prevAs"),partsNow:qiTopParts(g.cases,"note"),serialRep,
+      fix,fixState,postFix:fix?curCases.filter(c=>c.date>=fix.date).length:0,
+      fixIdx:fix?qiBucketIdx(buckets,fix.date):-1,
+      score:(spike?2:0)+(repeat?1:0)+(fixState==="after"?1:0)});
+  });
+  issues.sort((a,b)=>b.score-a.score||b.cur-a.cur||b.cases.length-a.cases.length||a.key.localeCompare(b.key));
+  return{issues,serialRepeats:qiSerialRepeats(cases,buckets,opt.dateStart,opt.dateEnd)}}
+/* 개선 효과: 적용일 전 90일 vs 적용일부터 최대 180일(오늘까지)의 월평균 (전체 지사 기준) */
+function qiFixEffect(cases,fix,today){
+  const sk=qiSymKey(fix.sym);const match=c=>c.model===fix.model&&qiSymKey(c.symptom)===sk;
+  const days=(f,t)=>Math.round((qiP(t)-qiP(f))/864e5)+1;
+  const bFrom=qiAddDays(fix.date,-90),bTo=qiAddDays(fix.date,-1),aFrom=fix.date;let aTo=qiAddDays(fix.date,179);if(aTo>today)aTo=today;
+  const aDays=aTo>=aFrom?days(aFrom,aTo):0;
+  const cntIn=(f,t)=>cases.filter(c=>match(c)&&c.date>=f&&c.date<=t).length;
+  const bCnt=cntIn(bFrom,bTo),aCnt=aDays?cntIn(aFrom,aTo):0;
+  const bAvg=bCnt/(90/30.44),aAvg=aDays?aCnt/(aDays/30.44):null;
+  const blocks=[];for(let i=-3;i<6;i++){const f=qiAddDays(fix.date,30*i);if(f>today)break;let t=qiAddDays(fix.date,30*i+29);if(t>today)t=today;blocks.push({from:f,to:t,after:i>=0,cnt:cntIn(f,t)})}
+  let status,chg=null;
+  if(aDays<30)status={k:"wait",t:"⏳ 개선 후 30일 미만 — 판단 보류"};
+  else if(bCnt===0)status=aCnt?{k:"bad",t:"⚠️ 개선 전 0건 → 개선 후 발생"}:{k:"none",t:"개선 전·후 모두 0건"};
+  else{chg=(aAvg-bAvg)/bAvg;status=chg<=-0.5?{k:"ok",t:"✅ 감소"}:chg<-0.2?{k:"part",t:"🔽 일부 감소"}:{k:"bad",t:"⚠️ 효과 미흡·재발 의심"}}
+  return{bFrom,bTo,aFrom,aTo,aDays,bCnt,aCnt,bAvg,aAvg,chg,status,blocks}}
+/*QI-CORE-END*/
+
+/* ── 데이터 로딩 (세션 캐시: 이전 기간은 한 번만 읽음, 오늘 이후 날짜는 캐시하지 않음) ── */
+const _qiCache={days:{},loaded:new Set()};
+function qiResetCache(){_qiCache.days={};_qiCache.loaded=new Set();window._qiEff={}}
+async function qiLoad(from,to){
+  if(!from||!to||from>to)return[];
+  const today=ymd(new Date());const days=[];
+  for(let d=qiP(from);ymd(d)<=to;d.setDate(d.getDate()+1))days.push(ymd(d));
+  const spans=[];let s=null,p=null;
+  days.forEach(d=>{if(!_qiCache.loaded.has(d)){if(!s)s=d;p=d}else if(s){spans.push([s,p]);s=null}});
+  if(s)spans.push([s,p]);
+  for(const [a,b] of spans){
+    const snap=await db.collection("reports").where("date",">=",a).where("date","<=",b).get();
+    const got={};snap.docs.forEach(doc=>{const e=doc.data();(got[e.date]=got[e.date]||[]).push(e)});
+    for(let d=qiP(a);ymd(d)<=b;d.setDate(d.getDate()+1)){const k=ymd(d);_qiCache.days[k]=got[k]||[];if(k<today)_qiCache.loaded.add(k)}
+  }
+  return days.flatMap(d=>_qiCache.days[d]||[]);
+}
+function qiFixes(){return(_settings&&Array.isArray(_settings.qualityFixes))?_settings.qualityFixes:[]}
+function qiWho(){try{const s=JSON.parse(localStorage.getItem("session")||"{}");return s.user?.name||s.code||""}catch(e){return""}}
+async function qiRun(ctx){
+  const box=document.getElementById("qiCard");if(!box)return;
+  box.innerHTML='<div class="chart-wrap" style="margin-bottom:14px"><h4 style="font-size:12px;font-weight:700;margin-bottom:6px">🚨 품질개선 검토 필요</h4><div class="loading" style="padding:8px;font-size:11px">이전 기간과 비교 분석 중...</div></div>';
+  try{
+    const buckets=qiBuckets(ctx.period,ctx.dateStart);
+    const hist=await qiLoad(buckets[0].from,qiAddDays(ctx.dateStart,-1));
+    if(ctx.token!==window._qiToken)return; // 그 사이 다른 기간/필터로 바뀜
+    const allE=[...hist,...(window._anEntries||[])];
+    const dset=new Set(allE.map(e=>e.date));const dl=[...dset];
+    const covered=buckets.map(b=>dl.some(d=>d>=b.from&&d<=b.to)); // 필터와 무관하게 보고서가 있는 구간
+    const cases=qiFlatten(allE,ctx.brF,ctx.mdF);
+    window._qiResult={ctx,buckets,cases,covered,showAll:false};
+    qiRecompute();
+  }catch(e){
+    console.error("qiRun:",e);
+    if(ctx.token===window._qiToken)box.innerHTML='<div class="chart-wrap" style="margin-bottom:14px"><h4 style="font-size:12px;font-weight:700;margin-bottom:6px">🚨 품질개선 검토 필요</h4><div style="color:var(--danger);font-size:11px">⚠️ 이전 기간 데이터를 불러오지 못했습니다: '+esc(e.message||String(e))+'</div></div>';
+  }
+}
+function qiRecompute(){
+  const R=window._qiResult;if(!R)return;
+  const res=qiDetect(R.cases,R.buckets,R.ctx.period,{today:ymd(new Date()),dateStart:R.ctx.dateStart,dateEnd:R.ctx.dateEnd,fixes:qiFixes(),covered:R.covered});
+  R.issues=res.issues;R.serialRepeats=res.serialRepeats;qiRenderCard();
+}
+function qiRuleText(period){const c=QI_CFG[period];
+  if(period==="week")return"급증: 이번 주가 직전 "+c.hist+"주 평균의 "+c.spikeRatio+"배↑ · "+c.spikeMin+"건↑ / 반복: 최근 "+c.repWin+"주 중 "+c.repHit+"주↑ 발생";
+  if(period==="month")return"급증: 이번 달이 직전 "+c.hist+"개월 평균의 "+c.spikeRatio+"배↑ · "+c.spikeMin+"건↑ / 반복: 최근 "+c.repWin+"개월 중 "+c.repHit+"개월↑ · "+c.repMin+"건↑";
+  return"급증: 어느 달이든 직전 3개월 평균의 "+c.spikeRatio+"배↑ · "+c.spikeMin+"건↑ / 반복: 연중 "+c.repHit+"개월↑ 발생 · "+c.repMin+"건↑"}
+function qiFmtN(v){return v==null?"-":(Math.round(v*10)/10).toString()}
+function qiRangeLbl(R){const b=R.buckets,f=b[0],l=b[b.length-1];return R.ctx.period==="week"?qiMD(f.from)+"~"+qiMD(l.to):f.lbl+"~"+l.lbl}
+function qiMD(s){const p=s.split("-");return(+p[1])+"/"+(+p[2])}
+function qiBars(counts,buckets,hl,fixIdx){
+  const today=ymd(new Date());const max=Math.max(1,...counts);let h='<div style="display:inline-flex;align-items:flex-end;gap:2px;height:22px;vertical-align:middle">';
+  counts.forEach((v,i)=>{const b=buckets[i];const fut=b.from>today;
+    if(i===fixIdx)h+='<div title="개선 적용" style="width:2px;height:22px;background:#27AE60;border-radius:1px"></div>';
+    const ht=fut?1:(v?Math.max(3,Math.round(v/max*20)):1);
+    const col=fut?"transparent":(i===hl?"#E74C3C":b.cur?"var(--primary)":"#C8D1DA");
+    h+='<div title="'+esc(b.lbl+" "+(fut?"-":v+"건"))+'" style="width:6px;height:'+ht+'px;background:'+col+';border-radius:1px"></div>'});
+  return h+'</div>'}
+function qiPartsTxt(list){return list.map(([p,n])=>esc(p)+" "+n).join(" · ")}
+function qiIssueHtml(it,i,period){
+  const unit=period==="week"?"주":"개월";const bd=it.spike?"#E74C3C":"#E67E22";
+  const subs=Object.entries(it.subs||{}).sort((a,b)=>b[1]-a[1]);
+  let h='<div style="border:1px solid var(--border);border-left:4px solid '+bd+';border-radius:8px;padding:8px 10px;margin-bottom:6px;background:var(--card)">'
+    +'<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">'
+    +'<div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;cursor:pointer" onclick="showQiIssue('+i+')">'
+    +(it.spike?'<span style="font-size:9px;font-weight:800;color:#fff;background:#E74C3C;padding:1px 6px;border-radius:4px">⚡급증</span>':'')
+    +(it.repeat?'<span style="font-size:9px;font-weight:800;color:#fff;background:#E67E22;padding:1px 6px;border-radius:4px">🔁반복</span>':'')
+    +'<span style="font-size:12px;font-weight:800;color:var(--primary)">'+esc(it.model)+'</span><span style="color:var(--ts)">·</span>'
+    +'<span style="font-size:12px;font-weight:700">'+esc(it.sym)+'</span>'
+    +(subs.length?'<span style="font-size:9px;color:var(--ts)">('+subs.map(([s,n])=>esc(s)+" "+n).join(" · ")+')</span>':'')
+    +'</div><div style="display:flex;align-items:center;gap:8px"><span style="font-size:14px;font-weight:800;color:'+bd+'">'+it.cur+'<span style="font-size:10px;font-weight:600">건</span></span>'
+    +qiBars(it.counts,window._qiResult.buckets,it.spike?it.spike.idx:-1,it.fixIdx)+'</div></div>';
+  const facts=[];
+  if(it.spike){if(period==="year")facts.push('<b style="color:#E74C3C">'+esc(it.spike.lbl)+' 급증 '+it.spike.cnt+'건</b> (직전 3개월 평균 '+qiFmtN(it.spike.base)+'건)');
+    else facts.push('<b style="color:#E74C3C">평소 '+qiFmtN(it.spike.base)+'건 → '+it.spike.cnt+'건</b>'+(it.spike.ratio?' ('+qiFmtN(it.spike.ratio)+'배)':' (신규 발생)'))}
+  if(it.repeat){if(period==="year")facts.push('<b style="color:#E67E22">'+it.repeat.win+'개월 중 '+it.repeat.hit+'개월 발생</b>');
+    else facts.push('<b style="color:#E67E22">최근 '+it.repeat.win+unit+' 중 '+it.repeat.hit+unit+' 발생 · '+it.repeat.total+'건</b>')}
+  facts.push('지사 '+it.branches+'곳');
+  h+='<div style="font-size:10px;margin-top:4px;color:var(--text)">'+facts.join(' · ')+'</div>';
+  const clues=[];
+  if(it.mfg.cluster){const c=it.mfg.cluster;clues.push('🏭 <b>제조 '+c.from+(c.to!==c.from?'~'+c.to.slice(5)+'월':'')+' 집중</b> ('+c.n+'/'+it.mfg.filled+'건)')}
+  else clues.push('<span style="color:var(--ts)">🏭 제조일 입력 '+it.mfg.filled+'/'+it.mfg.total+'건</span>');
+  if(it.partsPrev.length)clues.push('🔧 이전AS 언급: '+qiPartsTxt(it.partsPrev));
+  if(it.partsNow.length)clues.push('🛠️ 처리내용 언급: '+qiPartsTxt(it.partsNow));
+  if(it.serialRep)clues.push('🔁 동일 S/N 재방문 '+it.serialRep+'대');
+  h+='<div style="font-size:10px;margin-top:3px;color:var(--text);line-height:1.6">'+clues.join(' · ')+'</div>';
+  h+='<div style="display:flex;justify-content:space-between;align-items:center;margin-top:4px;gap:6px;flex-wrap:wrap"><div style="font-size:10px">';
+  if(it.fix){h+='<span style="color:#27AE60;font-weight:700">🛠 '+esc(qiMD(it.fix.date))+' 개선</span> ';
+    if(it.fixState==="after")h+='<span style="color:#fff;background:var(--danger);padding:1px 6px;border-radius:4px;font-weight:700">⚠️ 개선 후에도 발생 ('+it.postFix+'건)</span>';
+    else h+='<span style="color:var(--ts)">기간 중 개선 · 개선 후 '+it.postFix+'건</span>'}
+  h+='</div><div style="display:flex;gap:4px">'
+    +'<button onclick="showQiIssue('+i+')" style="padding:3px 9px;border:1px solid var(--border);border-radius:6px;background:transparent;color:var(--primary);font-size:10px;font-weight:600;cursor:pointer;font-family:inherit">상세</button>'
+    +(canEdit()?'<button onclick="qiOpenFixForm('+i+')" style="padding:3px 9px;border:1px solid #27AE60;border-radius:6px;background:transparent;color:#27AE60;font-size:10px;font-weight:600;cursor:pointer;font-family:inherit">🛠 개선등록</button>':'')
+    +'</div></div></div>';
+  return h}
+function qiRenderCard(){
+  const box=document.getElementById("qiCard");const R=window._qiResult;if(!box||!R)return;
+  const {issues,serialRepeats,ctx,buckets}=R;const LIMIT=8;
+  const shown=R.showAll?issues:issues.slice(0,LIMIT);
+  const filt=(ctx.brF!=="전체"?ctx.brF:"전체 지사")+" · "+(ctx.mdF!=="전체"?ctx.mdF:"전체 모델");
+  let h='<div class="chart-wrap" style="margin-bottom:14px;border-color:rgba(231,76,60,.35)">'
+    +'<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px">'
+    +'<h4 style="font-size:12px;font-weight:700">🚨 품질개선 검토 필요 <span style="font-size:11px;color:#E74C3C">'+issues.length+'건</span></h4>'
+    +'<span style="font-size:9px;color:var(--ts)">'+esc(filt)+' · 비교구간 '+esc(qiRangeLbl(R))+'</span></div>'
+    +'<div style="font-size:9px;color:var(--ts);margin-bottom:8px;line-height:1.5">'+esc(qiRuleText(ctx.period))+' · 문의·민원 등 비불량 유형 제외 · 보고서가 없는 구간은 비교에서 제외 · 단서(제조일·부품·S/N)는 비교구간 전체 기준 · 막대: '+(ctx.period==="week"?"주별":"월별")+' 건수(빨강=급증 구간, 초록선=개선 적용)</div>';
+  if(!issues.length)h+='<div style="text-align:center;padding:12px;color:var(--ts);font-size:11px">이번 기간에 급증·반복 기준에 해당하는 유형이 없습니다.</div>';
+  else{shown.forEach(it=>{h+=qiIssueHtml(it,issues.indexOf(it),ctx.period)});
+    if(issues.length>LIMIT)h+='<div style="text-align:center"><button onclick="window._qiResult.showAll=!window._qiResult.showAll;qiRenderCard()" style="padding:4px 12px;border:1px solid var(--border);border-radius:6px;background:transparent;color:var(--ts);font-size:10px;cursor:pointer;font-family:inherit">'+(R.showAll?'접기':'전체 '+issues.length+'건 보기')+'</button></div>'}
+  if(serialRepeats.length){
+    h+='<div style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--border)"><div style="font-size:11px;font-weight:700;margin-bottom:4px">🔁 동일 제품(S/N) 재방문 <span style="font-weight:400;color:var(--ts);font-size:9px">이번 기간 방문 포함 · 비교구간 내 2회 이상</span></div>';
+    serialRepeats.slice(0,10).forEach((r,i)=>{h+='<div onclick="showQiSerial('+i+')" style="font-size:10px;padding:3px 6px;border-radius:5px;cursor:pointer;line-height:1.6" onmouseover="this.style.background=\'var(--ibg)\'" onmouseout="this.style.background=\'\'">'
+      +'<b>'+esc(r.model)+'</b> <span style="color:var(--ts)">S/N '+esc(r.serial)+'</span> · <b style="color:#E74C3C">'+r.dates.length+'회</b> · '
+      +r.list.map(c=>esc(qiMD(c.date))+' '+esc(c.symptom||"-")).join(' → ')+'</div>'});
+    if(serialRepeats.length>10)h+='<div style="font-size:9px;color:var(--ts);padding-left:6px">외 '+(serialRepeats.length-10)+'대</div>';
+    h+='</div>'}
+  h+='<div id="qiFixPanel" style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--border)">'+qiFixPanelHtml()+'</div></div>';
+  box.innerHTML=h}
+/* ── 개선 이력 ── */
+function qiFixPanelHtml(){
+  const fixes=qiFixes().slice().sort((a,b)=>(b.date||"").localeCompare(a.date||""));const eff=window._qiEff||{};const ed=canEdit();
+  let h='<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px">'
+    +'<div style="font-size:11px;font-weight:700">🛠 개선 이력 <span style="font-weight:400;color:var(--ts);font-size:9px">'+fixes.length+'건 · 효과는 전체 지사 기준(개선 전 90일 vs 개선 후 최대 180일 월평균)</span></div><div style="display:flex;gap:4px">'
+    +(ed?'<button onclick="qiOpenFixForm(-1)" style="padding:3px 9px;border:1px solid #27AE60;border-radius:6px;background:transparent;color:#27AE60;font-size:10px;font-weight:600;cursor:pointer;font-family:inherit">+ 개선 등록</button>':'')
+    +(fixes.length?'<button id="qiEffBtn" onclick="qiCalcEffects()" style="padding:3px 9px;border:none;border-radius:6px;background:#27AE60;color:#fff;font-size:10px;font-weight:700;cursor:pointer;font-family:inherit">📈 효과 확인</button>':'')
+    +'</div></div><div id="qiFixForm"></div>';
+  if(!fixes.length)h+='<div style="font-size:10px;color:var(--ts);padding:4px 0">등록된 개선 이력이 없습니다. 프로그램 개선·부품 변경 등을 적용일과 함께 등록하면 전후 건수를 비교하고, 개선 후 다시 늘어나면 경고합니다.</div>';
+  fixes.forEach(f=>{const e=eff[f.id];
+    h+='<div style="font-size:10px;padding:5px 6px;border-radius:6px;background:var(--ibg);margin-bottom:4px;line-height:1.6">'
+      +'<div style="display:flex;justify-content:space-between;gap:6px"><div><b style="color:var(--primary)">'+esc(f.model)+'</b> · <b>'+esc(f.sym)+'</b> · <span style="color:#27AE60;font-weight:700">'+esc(f.date)+'</span> '+esc(f.note||"")
+      +(f.by?' <span style="color:var(--ts);font-size:9px">('+esc(f.by)+')</span>':'')+'</div>'
+      +(ed?'<button onclick="qiDelFix(\''+esc(f.id)+'\')" title="삭제" style="background:none;border:none;color:var(--ts);cursor:pointer;font-size:12px;padding:0 2px">✕</button>':'')+'</div>';
+    if(e){const col={ok:"#27AE60",part:"#2980B9",bad:"var(--danger)",wait:"var(--ts)",none:"var(--ts)"}[e.status.k];
+      const max=Math.max(1,...e.blocks.map(b=>b.cnt));
+      h+='<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">'
+        +'<span>개선 전 월평균 <b>'+qiFmtN(e.bAvg)+'건</b> → 개선 후 월평균 <b>'+(e.aAvg==null?"-":qiFmtN(e.aAvg)+'건')+'</b>'
+        +(e.chg!=null?' ('+(e.chg<=0?'▼':'▲')+Math.abs(Math.round(e.chg*100))+'%)':'')+'</span>'
+        +'<b style="color:'+col+'">'+e.status.t+'</b>'
+        +'<span style="display:inline-flex;align-items:flex-end;gap:2px;height:20px">'+e.blocks.map(b=>{const ht=b.cnt?Math.max(3,Math.round(b.cnt/max*18)):1;return(b.after&&b.from===f.date?'<span style="width:2px;height:20px;background:#27AE60"></span>':'')+'<span title="'+esc(qiMD(b.from)+'~'+qiMD(b.to)+' '+b.cnt+'건')+'" style="display:inline-block;width:7px;height:'+ht+'px;background:'+(b.after?'#27AE60':'#C8D1DA')+';border-radius:1px"></span>'}).join("")+'</span>'
+        +'<span style="color:var(--ts);font-size:9px">30일 단위</span></div>'}
+    h+='</div>'});
+  return h}
+function qiOpenFixForm(i){
+  if(!canEdit())return alert("편집 권한이 없습니다.");
+  const it=i>=0&&window._qiResult?window._qiResult.issues[i]:null;
+  const el=document.getElementById("qiFixForm");if(!el)return;
+  const models=[...new Set([...getAllModelNames(),...EXTRA_MODELS,...(window._qiResult?window._qiResult.issues.map(x=>x.model):[])])].filter(m=>m&&m!=="기타").sort();
+  const syms=[...new Set(getSyms().map(qiSymKey).filter(s=>s&&!QI_SKIP_SYM.has(s)))];
+  if(it&&!syms.includes(it.sym))syms.unshift(it.sym);
+  const sel=(id,list,v)=>'<select id="'+id+'" class="fi-sel" style="width:auto;padding:5px 8px;font-size:10px">'+list.map(x=>'<option'+(x===v?' selected':'')+'>'+esc(x)+'</option>').join("")+'</select>';
+  el.innerHTML='<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:8px;border:1px solid #27AE60;border-radius:8px;margin-bottom:6px;background:rgba(39,174,96,.05)">'
+    +sel("qiFxModel",models,it?it.model:models[0])+sel("qiFxSym",syms,it?it.sym:syms[0])
+    +'<input id="qiFxDate" type="date" value="'+ymd(new Date())+'" style="padding:4px 6px;font-size:10px;border:1px solid var(--border);border-radius:6px;font-family:inherit">'
+    +'<input id="qiFxNote" placeholder="개선 내용 (예: 프로그램 개선, 열교환기 사양 변경)" style="flex:1;min-width:160px;padding:5px 8px;font-size:10px;border:1px solid var(--border);border-radius:6px;font-family:inherit">'
+    +'<button id="qiFxSave" onclick="qiSaveFix()" style="padding:5px 12px;border:none;border-radius:6px;background:#27AE60;color:#fff;font-size:10px;font-weight:700;cursor:pointer;font-family:inherit">저장</button>'
+    +'<button onclick="document.getElementById(\'qiFixForm\').innerHTML=\'\'" style="padding:5px 10px;border:1px solid var(--border);border-radius:6px;background:transparent;color:var(--ts);font-size:10px;cursor:pointer;font-family:inherit">취소</button></div>';
+  el.scrollIntoView({block:"nearest",behavior:"smooth"});
+}
+async function qiReadFixes(){const d=await db.collection("settings").doc("config").get();return(d.exists&&Array.isArray(d.data().qualityFixes))?d.data().qualityFixes.slice():[]}
+async function qiSaveFix(){
+  if(!canEdit())return alert("편집 권한이 없습니다.");
+  const model=document.getElementById("qiFxModel")?.value||"",sym=document.getElementById("qiFxSym")?.value||"",date=document.getElementById("qiFxDate")?.value||"",note=(document.getElementById("qiFxNote")?.value||"").trim();
+  if(!model||!sym||!/^\d{4}-\d{2}-\d{2}$/.test(date))return alert("모델·불량유형·적용일을 입력하세요.");
+  const btn=document.getElementById("qiFxSave");if(btn){btn.disabled=true;btn.textContent="저장 중..."}
+  try{const arr=await qiReadFixes();
+    arr.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),model,sym,date,note,by:qiWho(),at:new Date().toISOString()});
+    await saveSettings({qualityFixes:arr});qiAfterFixChange();
+  }catch(e){alert("저장 실패: "+e.message);if(btn){btn.disabled=false;btn.textContent="저장"}}
+}
+async function qiDelFix(id){
+  if(!canEdit())return;
+  const f=qiFixes().find(x=>x.id===id);if(!confirm("개선 이력을 삭제할까요?\n\n"+(f?f.model+" · "+f.sym+" · "+f.date+" "+(f.note||""):"")))return;
+  try{const arr=(await qiReadFixes()).filter(x=>x.id!==id);await saveSettings({qualityFixes:arr});if(window._qiEff)delete window._qiEff[id];qiAfterFixChange()}
+  catch(e){alert("삭제 실패: "+e.message)}
+}
+function qiAfterFixChange(){if(window._qiResult)qiRecompute();else{const p=document.getElementById("qiFixPanel");if(p)p.innerHTML=qiFixPanelHtml()}}
+async function qiCalcEffects(){
+  const fixes=qiFixes();if(!fixes.length)return;const btn=document.getElementById("qiEffBtn");
+  if(btn){btn.disabled=true;btn.textContent="계산 중..."}
+  try{const today=ymd(new Date());window._qiEff=window._qiEff||{};
+    for(const f of fixes){if(!f.date)continue;let to=qiAddDays(f.date,179);if(to>today)to=today;
+      const ents=await qiLoad(qiAddDays(f.date,-90),to);
+      window._qiEff[f.id]=qiFixEffect(qiFlatten(ents,"전체","전체"),f,today)}
+    const p=document.getElementById("qiFixPanel");if(p)p.innerHTML=qiFixPanelHtml();
+  }catch(e){alert("효과 계산 실패: "+e.message);if(btn){btn.disabled=false;btn.textContent="📈 효과 확인"}}
+}
+/* ── 상세 팝업 ── */
+function showQiCases(title,sub,cases){
+  const R=window._qiResult||{ctx:{}};const ds=R.ctx.dateStart,de=R.ctx.dateEnd;
+  const inCur=c=>c.date>=ds&&c.date<=de;
+  const list=cases.slice().sort((a,b)=>(inCur(b)-inCur(a))||b.date.localeCompare(a.date));
+  let body='<div style="font-size:11px;color:var(--ts);margin-bottom:10px">'+sub+'</div><div style="display:flex;flex-direction:column;gap:6px">';
+  list.slice(0,80).forEach(c=>{const cur=inCur(c);
+    body+='<div style="background:var(--ibg);border-radius:8px;padding:8px 10px;border-left:3px solid '+(cur?'#E74C3C':'#C8D1DA')+'">'
+      +'<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;flex-wrap:wrap;gap:4px"><div><span style="font-weight:700;font-size:11px">'+esc(c.name)+'</span> <span style="font-size:10px;color:var(--ts)">'+esc(c.branch)+'</span> '
+      +(cur?'<span style="font-size:9px;color:#fff;background:#E74C3C;padding:0 5px;border-radius:3px">이번 기간</span>':'<span style="font-size:9px;color:var(--ts)">이전 기간</span>')+'</div>'
+      +'<span style="font-size:10px;color:var(--ts)">'+esc(c.date)+'</span></div><table style="width:100%;font-size:10px;border-collapse:collapse;background:#fff;border-radius:6px">';
+    [["모델",[c.rawModel||c.model,c.capacity,c.openclose].filter(Boolean).join(" · ")],["S/N",c.serial],["제조일",c.mfgDate],["설치일",c.instDate],["접수",c.symptom],["이전AS",c.prevAs],["고객반응",c.custResp],["초기진단",c.diag],["처리내용",c.note],["처리결과",c.action]]
+      .filter(([,v])=>v).forEach(([k,v])=>{body+='<tr style="border-bottom:1px solid var(--border)"><td style="padding:2px 6px;font-weight:600;color:var(--ts);width:52px;font-size:9px;vertical-align:top">'+esc(k)+'</td><td style="padding:2px 6px;white-space:pre-wrap">'+esc(String(v))+'</td></tr>'});
+    body+='</table></div>'});
+  if(list.length>80)body+='<div style="font-size:10px;color:var(--ts);text-align:center">외 '+(list.length-80)+'건</div>';
+  body+='</div>';
+  document.getElementById("delTitle").textContent=title;document.getElementById("delIcon").textContent="";
+  document.getElementById("delMsg").innerHTML=body;document.getElementById("delCancelBtn").style.display="none";
+  const b=document.getElementById("delBtn");b.textContent="닫기";b.style.background="var(--primary)";b.onclick=clDM;
+  document.getElementById("delModal").classList.add("open");
+}
+function showQiIssue(i){const R=window._qiResult;const it=R&&R.issues[i];if(!it)return;
+  const sub=esc(qiRangeLbl(R))+" 비교구간 "+it.cases.length+"건 (이번 기간 "+it.cur+"건) · 이번 기간이 위에 표시됩니다";
+  showQiCases("🚨 "+it.model+" / "+it.sym,sub,it.cases)}
+function showQiSerial(i){const R=window._qiResult;const r=R&&R.serialRepeats[i];if(!r)return;
+  showQiCases("🔁 "+r.model+" · S/N "+r.serial,esc(r.dates.length+"회 방문: "+r.dates.join(", ")),r.list)}
+/* AI 종합보고서용 요약 (현재 화면과 같은 기간·필터일 때만) */
+function qiPromptText(){
+  const R=window._qiResult;if(!R||!R.issues)return"";const rg=window._anDateRange||{};
+  const brF=document.getElementById("anBr")?.value||"전체",mdF=document.getElementById("anModel")?.value||"전체";
+  if(R.ctx.dateStart!==rg.dateStart||R.ctx.brF!==brF||R.ctx.mdF!==mdF||!R.issues.length)return"";
+  const unit=R.ctx.period==="week"?"주":"개월";
+  let t="\n[품질개선 검토 후보 — 급증·반복 자동 감지 ("+qiRuleText(R.ctx.period)+")]\n";
+  R.issues.slice(0,10).forEach(it=>{const p=[];
+    p.push("이번 기간 "+it.cur+"건");
+    if(it.spike)p.push(R.ctx.period==="year"?it.spike.lbl+" 급증 "+it.spike.cnt+"건(직전3개월 평균 "+qiFmtN(it.spike.base)+"건)":"급증: 평소 "+qiFmtN(it.spike.base)+"건→"+it.spike.cnt+"건");
+    if(it.repeat)p.push(R.ctx.period==="year"?"반복: "+it.repeat.win+"개월 중 "+it.repeat.hit+"개월 발생":"반복: 최근 "+it.repeat.win+unit+" 중 "+it.repeat.hit+unit+" 발생("+it.repeat.total+"건)");
+    p.push("지사 "+it.branches+"곳");
+    if(it.mfg.cluster)p.push("제조일 "+it.mfg.cluster.from+"~"+it.mfg.cluster.to+" 집중("+it.mfg.cluster.n+"/"+it.mfg.filled+"건)");
+    if(it.partsPrev.length)p.push("이전AS 언급 부품: "+it.partsPrev.map(([a,n])=>a+" "+n).join(", "));
+    if(it.partsNow.length)p.push("처리내용 언급 부품: "+it.partsNow.map(([a,n])=>a+" "+n).join(", "));
+    if(it.serialRep)p.push("동일 S/N 재방문 "+it.serialRep+"대");
+    if(it.fix)p.push("개선이력 "+it.fix.date+" "+(it.fix.note||"")+(it.fixState==="after"?" — 개선 후에도 발생":""));
+    t+="- "+it.model+" / "+it.sym+(Object.keys(it.subs||{}).length?"("+Object.entries(it.subs).map(([s,n])=>s+" "+n).join(", ")+")":"")+": "+p.join(", ")+"\n"});
+  return t}
+
 let _anChart=null;
 async function renderAn(){
   const el=document.getElementById("tabAnalysis");
   const monStr=el.dataset.mon;const mon=new Date(monStr+'T00:00:00');
   const period=el.dataset.period||"week";
+  const qiTok=(window._qiToken=(window._qiToken||0)+1);
   let dateStart,dateEnd,lblText;
   if(period==="year"){
     const y=mon.getFullYear();
@@ -2391,6 +2788,7 @@ async function renderAn(){
     html+='</tr></tbody></table></div>';
   }
 
+  html+='<div id="qiCard"></div>'; /* 품질개선 검토(급증·반복) — 이전 기간 비교 후 비동기로 채움 */
   const allCases=[];
   entries.forEach(e=>{if(brF!=="전체"&&e.branch!==brF)return;if(e.cases)e.cases.forEach(c=>{if(c.model||c.symptom)allCases.push({...c,model:normModel(c.model),_entry:e})})});
   const rows={},colSet=new Set();
@@ -2495,6 +2893,7 @@ async function renderAn(){
     +'</div><div id="anReportBox" style="font-size:12px;color:var(--ts)">선택 모델·기간 기준으로 불량유형(증상)이 왜 많이 발생했는지, 지사별/처리방법 패턴을 근거로 AI가 종합 분석합니다. 최근 3개월간 5건 이상 반복된 불량유형·단어는 "관찰이 필요한 유형"으로 함께 보고됩니다. 위 버튼을 눌러 생성하세요.</div>'
     +'</div>';
   document.getElementById("anBody").innerHTML=html;
+  qiRun({period,dateStart,dateEnd,brF,mdF,token:qiTok});
   // Draw the doughnut chart
   if(pieLabels.length>0){
     if(_anChart){try{_anChart.destroy()}catch(e){}_anChart=null}
@@ -2571,13 +2970,17 @@ async function buildAnReportPrompt(box){
       }
     });
     if(obsTxt)dataTxt+=obsTxt;
+    const qiTxt=qiPromptText();
+    if(qiTxt)dataTxt+=qiTxt;
     const userPrompt="다음은 대성쎌틱에너시스(주) 보일러 CS 현장 데이터 집계입니다.\n\n"+dataTxt
       +"\n\n위 데이터를 바탕으로 종합보고서를 작성해주세요. 다음 항목을 포함하세요:\n"
       +"1. 전체 현황 요약\n"
       +"2. 불량유형(증상)이 많이 발생한 원인 분석 — 지사별/처리방법 패턴과 현장 기록을 근거로 추정\n"
       +"3. 모델별 특이사항 (선택된 모델 간 비교)\n"
       +"4. 개선 제안 (재발 방지, 부품/설계 개선, 현장 대응 교육 등)\n"
-      +(obsTxt?"5. 관찰이 필요한 유형 — 위 '[관찰 필요 후보]' 데이터(최근 3개월간 5건 이상 반복 발생한 불량유형·단어)를 근거로 지속 관찰이 필요한 유형을 선별하고, 유형명·반복 건수·관찰이 필요한 이유·권장 모니터링 포인트를 제시. 일반적인 업무 용어가 아닌 실제 품질 이슈로 보이는 항목만 선별할 것\n\n":"\n")
+      +(obsTxt?"5. 관찰이 필요한 유형 — 위 '[관찰 필요 후보]' 데이터(최근 3개월간 5건 이상 반복 발생한 불량유형·단어)를 근거로 지속 관찰이 필요한 유형을 선별하고, 유형명·반복 건수·관찰이 필요한 이유·권장 모니터링 포인트를 제시. 일반적인 업무 용어가 아닌 실제 품질 이슈로 보이는 항목만 선별할 것\n":"")
+      +(qiTxt?(obsTxt?"6":"5")+". 품질개선 검토 — 위 '[품질개선 검토 후보]'(급증·반복 자동 감지)를 근거로 품질개선(설계·부품·생산Lot·프로그램)이 필요한 유형을 우선순위대로 제시하고, 유형별 추정 원인과 확인할 사항을 적을 것. 제조일이 특정 기간에 몰려 있으면 생산 Lot/초도품 문제 가능성을, 이전AS에서 같은 부품을 반복 교체했는데도 재발하면 그 부품이 근본원인이 아닐 가능성을, 개선 이력이 있는데 개선 후에도 발생하면 개선 효과 미흡 가능성을 검토할 것\n":"")
+      +"\n"
       +"실무 보고서 톤으로, 간결하고 근거 기반으로 작성해주세요. 확실하지 않은 추정은 '추정됨'이라고 표시해주세요.";
   return userPrompt;
 }
